@@ -70,6 +70,13 @@ Help contribute by opening a pull request to add more resources and tools!
   * BERT-based model for detecting toxic content in prompts to language models
 
 
+## Evaluation & Calibration
+
+* [zeai-triage by ZEAI](https://github.com/zeai-ai/zeai-triage)
+  * offline Python CLI that fits isotonic calibration to one category's classifier scores and picks a decision threshold from your own labels and false-positive / false-negative costs
+  * research preview; makes no network calls and writes plain JSON/CSV reports
+
+
 ## AI for Safety
 
 * [Guardrails AI](https://github.com/guardrails-ai/guardrails)
