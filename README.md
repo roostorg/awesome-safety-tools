@@ -66,6 +66,8 @@ Help contribute by opening a pull request to add more resources and tools!
   * machine learning model that detects and moderates harmful content in real-time voice chat on Roblox; focuses on spoken language detection
 * [Sentinel by Roblox](https://github.com/Roblox/Sentinel/tree/main)
   * Python library designed specifically for realtime detection of extremely rare classes of text by using contrastive learning principles
+* [slurguard](https://github.com/TristanUlrich/slurguard)
+  * library that keeps slurs out of usernames and short public text, undoing disguises (leetspeak, look-alike letters, spacing) while letting real names through; JavaScript and Python, runs locally with no API key
 * [Toxic Prompt RoBERTa by Intel](https://huggingface.co/Intel/toxic-prompt-roberta)
   * BERT-based model for detecting toxic content in prompts to language models
 
