@@ -185,6 +185,8 @@ Help contribute by opening a pull request to add more resources and tools!
 
 ## Investigation
 
+* [AutoCat](https://autocatsol.com)
+  * Solana token risk scanner for investigating a token before trading: price, liquidity, mint and freeze authority, top holders, LP lock status and the RugCheck score, as a web page and as an open-source MCP server for agents
 * [CIB MangoTree](https://github.com/CIB-Mango-Tree/CIB-Mango-Tree-Website)
   * collection of tools to aid researchers in coordinated inauthentic behavior (CIB) analysis
 * [Crossover](https://crossover.social/)
