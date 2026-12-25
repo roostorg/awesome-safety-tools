@@ -72,6 +72,8 @@ Help contribute by opening a pull request to add more resources and tools!
 
 ## AI for Safety
 
+* [AgentVault](https://github.com/ofraMesseJ/AgentVault)
+  * Hardened MIT-licensed Python AI agent execution runtime with 9 native sandboxed tools, WebSocket gateway, Docker isolation, multi-model/Ollama support, and runtime spend-cap containment
 * [Guardrails AI](https://github.com/guardrails-ai/guardrails)
   * Python framework that helps build safe AI applications checking input/output for predefined risks
 * [Kanana Safeguard By Kakao](https://huggingface.co/kakaocorp/kanana-safeguard-8b)
