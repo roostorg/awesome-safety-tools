@@ -68,6 +68,8 @@ Help contribute by opening a pull request to add more resources and tools!
   * Python library designed specifically for realtime detection of extremely rare classes of text by using contrastive learning principles
 * [Toxic Prompt RoBERTa by Intel](https://huggingface.co/Intel/toxic-prompt-roberta)
   * BERT-based model for detecting toxic content in prompts to language models
+* [Velma Synthetic Voice Call Screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening)
+  * Python demo that screens Twilio Media Streams call audio for AI-generated or cloned voices using the Modulate Velma API (needs a Modulate API key)
 
 
 ## AI for Safety
