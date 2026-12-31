@@ -107,6 +107,8 @@ Help contribute by opening a pull request to add more resources and tools!
   * privacy redaction aid, not a Trust & Safety content moderator; it does not guarantee anonymization, compliance, or security
 * [Presidio by Microsoft](https://github.com/data-privacy-stack/presidio)
   * toolset for detecting Personal Identifiable Information (PII) and other sensitive data in images and text
+* [Velma PII Redaction Gateway](https://github.com/modulate-ai/velma-pii-redaction-gateway)
+  * Python gateway that redacts PII and PHI from live call audio and transcripts using the Modulate Velma API (needs a Modulate API key)
 
 
 ## Core Infrastructure
