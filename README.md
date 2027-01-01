@@ -205,6 +205,8 @@ Help contribute by opening a pull request to add more resources and tools!
   * Python library for ThreatExchange
 * [TikTok Observatory](https://github.com/aiforensics/tkobservatory)
   * open-source project maintained by [AI Forensics](https://aiforensics.org/) that allows researchers to monitor the promotion and demotion of content by the TikTok reccomendation algorithm
+* [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit)
+  * open-source CLI and library maintained by [Deleted Tweets Finder](https://deletedtweetsfinder.com/deleted-tweet-viewer) for merging multi-host Wayback Machine X (Twitter) CDX captures, checking live deletion status, and decoding 64-bit Snowflake UTC timestamps
 
 
 ## Datasets
