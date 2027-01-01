@@ -54,6 +54,8 @@ Help contribute by opening a pull request to add more resources and tools!
 * [Ocular by NOPE](https://ocular-oss.nope.net)
   * behavioral embedding classifier for fine-grained safety signals (depression, loneliness, AI-manipulation patterns) in human-AI conversations
   * container at ghcr.io/nope-net/ocular-oss
+* [On-device Nudity Detector by Fluxera](https://github.com/Bahoz420/on-device-nudity-detector)
+  * small classification head (16 KB) on SigLIP 2 and Marqo that finds nude photos in a local folder; nothing is uploaded, with published test results and false alarm rates
 * [OSmod by Jigsaw](https://github.com/conversationai/conversationai-moderator)
   * toolkit of machine learning (ML) tools, models, and APIs that platforms can use to moderate content
 * [Perspective API by Jigsaw](https://github.com/conversationai/perspectiveapi)
